@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "qXpWDtSlPDA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\abhatnagar\\OneDrive - California Creative Solutions, Inc\\D\\Zoho AI ChatBot\\Zoho AI Chat Project\\Project\\ZohoAIChatBot\\ZohoAIChatBot.API\\ZohoAIChatBot.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abhatnagar\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
+    "C:\\Users\\abhatnagar\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
